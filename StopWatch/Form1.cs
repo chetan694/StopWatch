@@ -8,13 +8,11 @@ namespace StopWatch
         int hours = 0;
         int minutes = 0;
         int seconds = 0;
-
         Timer timer1 = new Timer();
 
         public Form1()
         {
             InitializeComponent();
-
             timer1.Interval = 1000; // 1 second
             timer1.Tick += timer1_Tick;
         }
